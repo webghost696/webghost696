@@ -20,8 +20,6 @@
 
 <br />
 
-<img align="right" alt="coding" width="320" src="https://raw.githubusercontent.com/rajpratyush/rajpratyush/master/me_1.gif" />
-
 ### 👨‍💻 About Me
 
 - 🔭 **SDE L2** at **Hummingbird Web Solutions** — building scalable backend architectures, microservices, and distributed systems using **Java, Go, and React/Next.js**.
